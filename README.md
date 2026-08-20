@@ -2,7 +2,7 @@
 
 Extract eBay **search listings** and **product pages** as clean, normalized JSON, using the [Scrapeless](https://www.scrapeless.com/?utm_source=github&utm_medium=partnership&utm_campaign=ebay-scraper) cloud [Scraping Browser](https://www.scrapeless.com/en/product/scraping-browser?utm_source=github&utm_medium=partnership&utm_campaign=ebay-scraper) — no local Chrome, no proxy fleet.
 
-Four interchangeable surfaces (Python, Node.js, CLI, MCP) emit the **same JSON shape**, documented in [`DATA_MODEL.md`](DATA_MODEL.md).
+Three interchangeable surfaces (Python, Node.js and CLI) emit the **same JSON shape**, documented in [`DATA_MODEL.md`](DATA_MODEL.md).
 
 ## Use case
 
@@ -62,7 +62,6 @@ EBAY_SAMPLE_PRODUCT_URL="https://www.ebay.com/itm/177439887865" python run.py
 | Python | [`browser/python`](browser/python/) | official `scrapeless` SDK + Playwright over CDP |
 | Node.js | [`browser/nodejs`](browser/nodejs/) | official `@scrapeless-ai/sdk` + puppeteer-core over CDP |
 | CLI | [`browser/cli`](browser/cli/) | `scrapeless-scraping-browser` CLI with in-page `eval` |
-| MCP | [`browser/mcp`](browser/mcp/) | Scrapeless MCP server — conversational, no code |
 
 | Python | Node.js |
 |---|---|
@@ -143,7 +142,7 @@ The Python suite validates each record against the documented schema and skips i
 ## Verification status
 
 - **Verified live on 2026-08-12** — the Python surface completed a full run in 133 s: 146 search listings plus one product page, no block and no CAPTCHA. The committed `browser/python/results/` fixtures come from that run.
-- **Not re-run in this pass:** the Node.js, CLI and MCP surfaces. They were carried over unchanged from the upstream monorepo and share the data model, but their committed fixtures are older than the Python ones.
+- **Not re-run in this pass:** the Node.js and CLI surfaces. They were carried over unchanged from the upstream monorepo and share the data model, but their committed fixtures are older than the Python ones.
 
 ## Project structure
 
@@ -153,8 +152,7 @@ ebay-scraper/
 ├── browser/
 │   ├── python/                   # SDK + Playwright over CDP, with pytest validators
 │   ├── nodejs/                   # SDK + puppeteer-core over CDP
-│   ├── cli/                      # scrapeless-scraping-browser CLI
-│   └── mcp/                      # Scrapeless MCP server config
+│   └── cli/                      # scrapeless-scraping-browser CLI
 ├── .env.example
 └── LICENSE
 ```

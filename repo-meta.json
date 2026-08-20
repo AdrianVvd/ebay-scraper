@@ -1,6 +1,6 @@
 {
   "name": "ebay-scraper",
-  "description": "Scrape eBay product and search listings as structured JSON with the Scrapeless Scraping Browser — Python, Node.js, CLI, and MCP surfaces.",
+  "description": "Scrape eBay product and search listings as structured JSON with the Scrapeless Scraping Browser — Python, Node.js, and CLI surfaces.",
   "homepage": "https://www.scrapeless.com/en/product/scraping-browser",
   "topics": [
     "ebay",
@@ -32,6 +32,6 @@
     "date": "2026-08-12",
     "surface": "Scraping Browser over CDP, Python surface",
     "evidence": "run.py completed in 133s: 146 search listings for 'iphone 12' plus one product page; url/title/price/shipping/photo populated on all 146, location/subtitles/rating empty on 26 (18%); committed fixtures are from this run, untrimmed",
-    "untested": "Node.js, CLI and MCP surfaces carried over from the monorepo unchanged and not re-run"
+    "untested": "Node.js and CLI surfaces carried over from the monorepo unchanged and not re-run"
   }
 }
