@@ -5,7 +5,7 @@ ESM Ebay scraper built on the official [`@scrapeless-ai/sdk`](https://www.npmjs.
 ## Install
 
 ```bash
-npm install
+pnpm install --frozen-lockfile
 ```
 
 ## Run
@@ -19,7 +19,7 @@ SAVE_TEST_RESULTS=true node run.mjs         # write to results/*.json
 ## Test
 
 ```bash
-SCRAPELESS_API_KEY=sk_... npm test
+SCRAPELESS_API_KEY=sk_... pnpm test
 ```
 
 Validates output against [`../../DATA_MODEL.md`](../../DATA_MODEL.md) via zod.
